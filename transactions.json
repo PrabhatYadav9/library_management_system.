@@ -1,0 +1,9 @@
+[
+    {
+        "book_id": 1,
+        "member_id": 1,
+        "issue_date": "2026-02-18",
+        "return_date": "2026-02-18",
+        "fine": 0
+    }
+]
